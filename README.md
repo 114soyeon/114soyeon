@@ -138,9 +138,9 @@
   <thead>
     <tr>
       <th align="center" width="22%">프로젝트</th>
-      <th align="center" width="48%">주요 작업</th>
-      <th align="center" width="15%">기간</th>
-      <th align="center" width="15%">기여도</th>
+      <th align="center" width="46%">주요 작업</th>
+      <th align="center" width="16%">기간</th>
+      <th align="center" width="16%">기여도</th>
     </tr>
   </thead>
   <tbody>
@@ -149,6 +149,9 @@
       <td>메인, 커리큘럼, 프로그램, 문의하기, Campus List</td>
       <td align="center">4주</td>
       <td align="center">100%</td>
+      <td align="center">
+        <a href="https://www.kbiz.or.kr/ko/index/index.do">PC</a>
+      </td>
     </tr>
     <tr>
       <td><b>EasyUtter</b></td>
@@ -184,11 +187,11 @@
 <table width="100%">
   <thead>
     <tr>
-      <th align="center" width="22%">프로젝트</th>
-      <th align="center" width="38%">주요 작업</th>
+      <th align="center" width="20%">프로젝트</th>
+      <th align="center" width="42%">주요 작업</th>
       <th align="center" width="12%">기간</th>
       <th align="center" width="12%">기여도</th>
-      <th align="center" width="16%">링크</th>
+      <th align="center" width="14%">링크</th>
     </tr>
   </thead>
   <tbody>
