@@ -132,7 +132,7 @@
 
 ## 💼 Experience
 
-### 01. 자사몰
+### 01. 자사몰 (주) 온티칭 | 2022.10 ~ 2023.06
 
 <table width="100%">
   <thead>
@@ -179,15 +179,16 @@
 
 <br/>
 
-### 02. SI
+### 02. SI (주) 시아나 | 2023.06 ~ 2025.12
 
 <table width="100%">
   <thead>
     <tr>
       <th align="center" width="22%">프로젝트</th>
-      <th align="center" width="48%">주요 작업</th>
-      <th align="center" width="15%">기간</th>
-      <th align="center" width="15%">기여도</th>
+      <th align="center" width="38%">주요 작업</th>
+      <th align="center" width="12%">기간</th>
+      <th align="center" width="12%">기여도</th>
+      <th align="center" width="16%">링크</th>
     </tr>
   </thead>
   <tbody>
@@ -196,24 +197,45 @@
       <td>대고객 시스템 전체 화면 퍼블리싱 (PC/MO)</td>
       <td align="center">3개월</td>
       <td align="center">100%</td>
+      <td align="center">
+        <a href="https://www.kbiz.or.kr/ko/index/index.do">PC</a>
+      </td>
     </tr>
     <tr>
       <td><b>SC제일은행</b></td>
       <td>웹 접근성 개선 퍼블리싱</td>
       <td align="center">5개월</td>
       <td align="center">100%</td>
+      <td align="center">
+        <a href="https://open.standardchartered.co.kr/login/index">PC</a>
+      </td>
     </tr>
     <tr>
       <td><b>현대제철 HCORE STORE</b></td>
       <td>전자상거래 플랫폼 전체 화면 퍼블리싱 (PC/MO)</td>
       <td align="center">7개월</td>
       <td align="center">100%</td>
+      <td align="center">
+        <a href="https://hcorestore.hyundai-steel.com">PC</a> ·
+        <a href="https://hcorestore-m.hyundai-steel.com">MO</a>
+      </td>
+    </tr>
+    <tr>
+      <td><b>KBIZ 정책아카이브 구축</b></td>
+      <td>관리자 페이지 퍼블리싱</td>
+      <td align="center">4주</td>
+      <td align="center">100%</td>
+      <td align="center"> - </td>
     </tr>
     <tr>
       <td><b>공제기금 홈페이지</b></td>
       <td>메인페이지 및 CSS 개선 (PC/MO)</td>
       <td align="center">4주</td>
       <td align="center">100%</td>
+      <td align="center">
+        <a href="https://fund.kbiz.or.kr/index.do">PC</a> ·
+        <a href="https://fundm.kbiz.or.kr/index.do">MO</a>
+      </td>
     </tr>
   </tbody>
 </table>
