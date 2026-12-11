@@ -149,9 +149,6 @@
       <td>메인, 커리큘럼, 프로그램, 문의하기, Campus List</td>
       <td align="center">4주</td>
       <td align="center">100%</td>
-      <td align="center">
-        <a href="https://www.kbiz.or.kr/ko/index/index.do">PC</a>
-      </td>
     </tr>
     <tr>
       <td><b>EasyUtter</b></td>
