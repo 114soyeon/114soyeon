@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F5F3EF&height=190&section=header&text=SOYEON%20KIM&fontSize=44&fontColor=25312D&fontAlignY=42&desc=FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=C96F85" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F5F3EF&height=190&section=header&text=SOYEON%20KIM&fontSize=44&fontColor=25312D&fontAlignY=42&desc=WEB%20PUBLISHER%20%26%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=C96F85" width="100%" />
 
 <br/>
 
@@ -13,7 +13,7 @@
 
 ### 디자인과 기술을 연결하는 웹 퍼블리셔 & 개발자
 
-디자인 의도를 정확하게 구현하는 퍼블리싱 역량과  
+시맨틱 HTML·반응형·웹 접근성 기반의 퍼블리싱 역량과  
 React·JavaScript를 활용한 프론트엔드 개발 역량을 갖추고 있습니다.
 
 <br/>
@@ -244,5 +244,5 @@ React·JavaScript를 활용한 프론트엔드 개발 역량을 갖추고 있습
 <br/><br/>
 
 <div align="center">
-<sub>© 2026 SOYEON KIM · FRONTEND DEVELOPER</sub>
+<sub>© 2026 SOYEON KIM · WEB PUBLISHER & FRONTEND DEVELOPER</sub>
 </div>
