@@ -98,13 +98,13 @@ React·JavaScript를 활용한 프론트엔드 개발 역량을 갖추고 있습
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <!--  <tr>
       <td><b>SWATCHURE</b></td>
       <td>브랜드 간 색조 제품을 직접 비교·공유하고, 개인 취향 기반 제품 추천을 제공하는 뷰티 플랫폼</td>
       <td>UI/UX Design, Publishing, Frontend</td>
       <td>React, JavaScript</td>
       <td>-</td>
-    </tr>
+    </tr> -->
     <tr>
       <td><b>Caring</b></td>
       <td>돌하루팡 렌터카 웹사이트 리뉴얼</td>
