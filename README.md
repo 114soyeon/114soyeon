@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F5F3EF&height=190&section=header&text=SOYEON%20KIM&fontSize=44&fontColor=25312D&fontAlignY=42&desc=WEB%20PUBLISHER%20%2F%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=C96F85" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F5F3EF&height=190&section=header&text=SOYEON%20KIM&fontSize=44&fontColor=25312D&fontAlignY=42&desc=WEB%20PUBLISHER%20%2F%20FRONTEND%20DEVELOPER&descSize=14&descAlignY=65&descColor=C96F85&animation=none" width="100%" />
 
 <br/>
 
