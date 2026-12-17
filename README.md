@@ -106,15 +106,6 @@ React·JavaScript를 활용한 프론트엔드 개발 역량을 갖추고 있습
       <td>-</td>
     </tr> -->
     <tr>
-      <td><b>Caring</b></td>
-      <td>돌하루팡 렌터카 웹사이트 리뉴얼</td>
-      <td>UI/UX Design, Publishing</td>
-      <td>HTML, CSS, JavaScript</td>
-      <td>
-        <a href="https://github.com/114soyeon/caring" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </td>
-    </tr>
-    <tr>
       <td><b>Fixpick</b></td>
       <td>고정지출 관리 및 결제일 알림 서비스</td>
       <td>Frontend</td>
@@ -122,6 +113,15 @@ React·JavaScript를 활용한 프론트엔드 개발 역량을 갖추고 있습
       <td>
         <a href="https://github.com/114soyeon/Fixpick" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://fixpick-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Demo</a>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Caring</b></td>
+      <td>돌하루팡 렌터카 웹사이트 리뉴얼</td>
+      <td>UI/UX Design, Publishing</td>
+      <td>HTML, CSS, JavaScript</td>
+      <td>
+        <a href="https://github.com/114soyeon/caring" target="_blank" rel="noopener noreferrer">GitHub</a>
       </td>
     </tr>
   </tbody>
